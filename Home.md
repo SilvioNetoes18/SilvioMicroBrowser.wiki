@@ -4,11 +4,11 @@ Minimum Requirements
 
 64KB RAM Memory
 2MHz Processor
-4MB Storage Disk
+20KB Storage Disk
 
 
 Recommended Requirements
 
 128KB RAM Memory
 5MHz Processor
-8MB Storage Disk
+40KB Storage Disk
